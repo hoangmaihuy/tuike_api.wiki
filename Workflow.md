@@ -1,6 +1,6 @@
 Enviroment:
-- TEST: [http://elective-api-test.herokuapp.com/](http://elective-api-test.herokuapp.com/)
-- LIVE: [http://elective-api.herokuapp.com/](http://elective-api.herokuapp.com/)
+- TEST: [http://tuike-api-test.herokuapp.com/](http://elective-api-test.herokuapp.com/)
+- LIVE: [http://tuike-api.herokuapp.com/](http://elective-api.herokuapp.com/)
 
 There are 3 important branches:
 - `master` for stable code, protected
