@@ -15,7 +15,7 @@
 - Request and response body in **json** format
 - Request and response body must be json object
 - Response body format:
-```json
+```
 {
     "result": string,
     "reply": {
