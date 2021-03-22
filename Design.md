@@ -15,7 +15,7 @@
 - Request and response body in **json** format
 - Request and response body must be json object
 - Response body format:
-```
+```json
 {
     "result": string,
     "reply": {
@@ -43,6 +43,7 @@
 | school_id       | int         | 开课单位       |
 | credit          | smallint    | 学分           |
 | review_count    | int         | 测评数         |
+| overall_score   | int         |                |
 | recommend_score | real        | 平均推荐分     |
 | content_score   | real        | 平均课程内容分 |
 | exam_score      | real        | 平均考核分     |
@@ -64,6 +65,7 @@
 | teacher_id      | int         |                |
 | semester        | varchar[20] |                |
 | review_count    | int         |                |
+| overall_score   | int         |
 | recommend_score | real        | 平均推荐分     |
 | teaching_score  | real        | 教学分         |
 | content_score   | real        | 平均课程内容分 |
@@ -77,6 +79,7 @@
 | id              | serial      | auto increment |
 | name            | varchar[20] | 老师姓名       |
 | school_id       | int         | 工作单位       |
+| overall_score   | real        |
 | recommend_score | real        | 平均推荐分     |
 | teaching_score  | real        | 平均教学分     |
 | create_time     | timestamp   |                |
@@ -92,6 +95,7 @@
 | class_id        | int          |                  |
 | title           | varchar[100] | 标题             |
 | content         | text         | 内容             |
+| overall_score   | real         |
 | recommend_score | smallint     | 推荐分 [1-5]     |
 | teaching_score  | smallint     | 教学分 [1-5]     |
 | content_score   | smallint     | 课程内容分 [1-5] |
@@ -115,6 +119,6 @@
 | object_id | int         |                |
 | user_ip   | varchar[20] |                |
 
-| index_name  | index_data | reason                            |
-| ----------- | ---------- | --------------------------------- |
-| user_ip_object_id_idx | (user_ip, object_id)    | prevent one user do action many times|
+| index_name            | index_data           | reason                                |
+| --------------------- | -------------------- | ------------------------------------- |
+| user_ip_object_id_idx | (user_ip, object_id) | prevent one user do action many times |
